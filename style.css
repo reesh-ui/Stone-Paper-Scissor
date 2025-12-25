@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  background-color: #081b31;
+  color: white;
+  height: 5rem;
+  line-height: 5rem;
+}
+
+/* Choices */
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.choice {
+  height: 140px;
+  width: 140px;
+  border-radius: 50%;
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.choice:hover {
+  outline: 5px solid black;
+}
+
+/* Colors like the picture */
+.rock {
+  background-color: #f26c85;
+}
+
+.paper {
+  background-color: #b97adf;
+}
+
+.scissors {
+  background-color: #7aa6ff;
+}
+
+/* Scoreboard */
+.score-board {
+  display: flex;
+  justify-content: center;
+  gap: 6rem;
+  margin-top: 3rem;
+  font-size: 2rem;
+}
+
+#user-score,
+#comp-score {
+  font-size: 3.5rem;
+}
+
+/* Message */
+.msg-container {
+  margin-top: 4rem;
+}
+
+#msg {
+  background-color: #081b31;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 0.7rem;
+  font-size: 1.5rem;
+}
